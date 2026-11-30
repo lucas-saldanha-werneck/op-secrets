@@ -91,6 +91,8 @@ claude plugin install op-secrets@lucas-tools
 ```
 Copying `skills/op-secrets/` into `~/.claude/skills/` gives the rules only, no hooks.
 
+Skill only (any agent): `npx skills add lucas-saldanha-werneck/op-secrets`
+
 ### Make plain `claude` do it (optional)
 
 ```bash
