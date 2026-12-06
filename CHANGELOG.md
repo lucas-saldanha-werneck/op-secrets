@@ -3,6 +3,11 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Versions: [Semantic Versioning](https://semver.org/). Release notes and downloadable assets: [GitHub Releases](https://github.com/lucas-saldanha-werneck/op-secrets/releases).
 
+## [0.8.0] - 2026-12-06
+
+### Changed
+- Shorter skill, same behaviour: SKILL.md went from 10,122 to about 7,500 characters. The Purpose, Instructions summary, Prerequisites, Limitations and Examples sections repeated the rule and workflows and are gone; the guard-hook, security-model and troubleshooting text is tighter. Every rule is unchanged.
+
 ## [0.7.3] - 2026-11-19
 
 ### Fixed
